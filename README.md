@@ -22,6 +22,7 @@ O site conta com múltiplas seções organizadas de forma intuitiva:
 - 💼 Projetos  
 
 ---
+https://meu-portfolio-zeta-ten.vercel.app/
 
 ## 🌐 Preview do Portfólio
 
@@ -30,8 +31,6 @@ O site conta com múltiplas seções organizadas de forma intuitiva:
 ![Preview do Portfólio](img/hard.png)
 ![Preview do Portfólio](img/experiencia.png)
 ![Preview do Portfólio](img/projetos.png)
-
-https://meu-portfolio-zeta-ten.vercel.app/
 
 ---
 
